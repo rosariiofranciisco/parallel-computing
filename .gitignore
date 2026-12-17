@@ -6,3 +6,4 @@ error.txt
 __pycache__/
 *.pyc
 .vscode/
+integral-mpi/out.txt
