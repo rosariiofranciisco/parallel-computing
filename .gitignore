@@ -1,0 +1,8 @@
+a.out
+integral_openmp
+*.exe
+*.o
+error.txt
+__pycache__/
+*.pyc
+.vscode/
